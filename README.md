@@ -1,29 +1,32 @@
-# BitByBit.Life · A voice companion concept
+# BitByBit.Life · How does a voice companion show it is listening?
 
-This landing page presents a conversational companion designed around listening. The page introduces the idea, explains the intended experience and links to a contact section.
+I co-founded BitByBit.Life with Hannah Liu. I was CTO and Hannah was CEO, as recorded in [the original team section](index.html#L190-L271). This site introduces the companion we imagined for someone who wants a little room to finish a thought.
 
 ![BitByBit.Life landing page](docs/previews/landing.png)
 
-## A moment the concept is designed for
+## The pause is part of the interaction
 
-Someone comes home with a story they want to tell while the details are still fresh. They want space to finish a thought before receiving a reply. The interesting design question is how a voice companion could signal attention without interrupting.
+> **Speaker** · “I finally told my manager about the project, and…”
+>
+> *A few seconds pass.*
+>
+> **Speaker** · “…she wants me to lead it.”
+>
+> **Companion** · “What was it like to hear that?”
 
-The page gives visitors a product promise and a way to learn more. A useful review is to read the headline, predict what the first interaction would feel like and compare that expectation with the services section.
+This fictional exchange makes the timing problem concrete. An immediate answer after “and” could cut the speaker off. Waiting too long after the second sentence could feel like a dropped connection. I would test the timing with both kinds of pause.
 
-## Implementation
+This repository preserves the landing page. Its platform, privacy, beta and pricing statements describe the original pitch. The sample exchange illustrates intent. Voice behavior and data handling cannot be evaluated from the page.
 
-Read [the HTML](index.html) from the hero to the services and team sections. Styles, fonts and images live under [assets](assets). The original template [license](license.txt) is included.
-
-Serve the directory on localhost and open the root page. Follow Explore to the services section. Check the navigation and contact layout without submitting a message.
-
-## Run locally
+<details>
+<summary>Preview the page and review template terms</summary>
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Verification and limits
+Open `http://127.0.0.1:8000/` and follow **Explore** to [the services section](index.html#L128-L188). The page opened in Chromium with remote requests blocked. The check covered layout and did not submit a contact message.
 
-The static page opened in Chromium with remote requests blocked. This verifies layout startup. The checkout represents the product pitch and contains no voice model evaluation.
+[Assets](assets) include styles, fonts and images. The Stack Lite [template terms](license.txt) require retaining the footer credit and describe permitted use.
 
-The next design artifact worth adding would be a short, clearly labeled sample conversation showing how the companion handles a pause.
+</details>
